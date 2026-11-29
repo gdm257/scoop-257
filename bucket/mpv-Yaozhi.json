@@ -1,0 +1,32 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "1.1.3-1",
+    "description": "mpv-Yaozhi 自制整合包 -重构mpv播放内核 - 自制 UI 优化、可视化配置脚本、弹幕、中文 stats",
+    "homepage": "https://github.com/Yaozhil/mpv-Yaozhi",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi%EF%BC%881.1.3-1%EF%BC%89/Yaoplayer-1.1.3-1.7z",
+            "hash": "sha256:1b3da129d41066e9135b73d85bfc4d53acc1c9696afc50a5ffb55540536501b4",
+            "extract_dir": "Yaoplayer-1.1.3-1"
+        }
+    },
+    "bin": ["Yaoplayer.exe"],
+    "shortcuts": [
+        ["Yaoplayer.exe", "Yaopalyer"],
+        ["Yaoplayer.exe", "杳知MPV"],
+        ["杳知配置助手7.2（MPV）.exe", "杳知配置助手"]
+    ],
+    "persist": ["portable_config"],
+    "checkver": {
+        "github": "https://github.com/Yaozhil/mpv-Yaozhi"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Yaozhil/mpv-Yaozhi/releases/download/mpv-Yaozhi%EF%BC%88${version}%EF%BC%89/Yaoplayer-$version.7z",
+                "extract_dir": "Yaoplayer-$version"
+            }
+        }
+    }
+}
