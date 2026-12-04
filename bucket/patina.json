@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "A beautiful Windows desktop time tracking app built with Tauri & React",
     "homepage": "https://github.com/Ceceliaee/patina",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.0/Patina_2.1.0_x64-setup.exe#/dl.7z",
-            "hash": "0561aec2374696f067966075ea7ce15c85c5efaafedcce43055403bac351f721"
+            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.1.1/Patina_2.1.1_x64-setup.exe#/dl.7z",
+            "hash": "11514457e1c48b233cbdad8bab065a7a8dd2307853c69792f67f68789e0ca56f"
         }
     },
     "extract_dir": ".patina-staging",
