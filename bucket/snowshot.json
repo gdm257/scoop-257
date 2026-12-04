@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.7.3",
+    "version": "1.7.4",
     "description": "Capture, annotate, extract text, and record your screen. Turn a moment into something worth sharing",
     "homepage": "https://github.com/mg-chao/snow-shot",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.7.3_snow-shot/snow-shot-1.7.3-windows-x64-portable.zip",
-            "hash": "e4893f2cf8c2514d7b6f2579b7ae239880007c3396de13e75c42524410cb2090"
+            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.7.4_snow-shot/snow-shot-1.7.4-windows-x64-portable.zip",
+            "hash": "a77112cef498fca49bdac49b81508e1de72ac0ac3eaedb6ed744cedf81256e2a"
         }
     },
     "extract_dir": "bin",
