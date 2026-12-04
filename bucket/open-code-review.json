@@ -1,17 +1,17 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.14.7",
+    "version": "1.14.8",
     "description": "Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible",
     "homepage": "https://github.com/alibaba/open-code-review",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.7/opencodereview-windows-amd64.exe#/opencodereview.exe",
-            "hash": "81d3eac78bfc92b73d744fc842ca81bcea846f8047851bed8ce92d933ba28f28"
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.8/opencodereview-windows-amd64.exe#/opencodereview.exe",
+            "hash": "5c5c6475c4c3131620c2f2dd33cba92fbe5e554430454cb0ba01e01c3fccd1a3"
         },
         "arm64": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.7/opencodereview-windows-arm64.exe#/opencodereview.exe",
-            "hash": "24f58a757ddddec0af02a036c7cf01d9bcb3087a5c6cb0cdc0c89cc2ef8869f7"
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.8/opencodereview-windows-arm64.exe#/opencodereview.exe",
+            "hash": "b37bf33b8ab822670813b68e30a190045b6d951888d32edc4fe6db928c205d2f"
         }
     },
     "bin": [
