@@ -1,24 +1,38 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "description": "面向开发者与 AI Agent 的开源流量调试工作台，让业务异常可筛选、调试修改可追溯、排查现场可分享",
     "homepage": "https://github.com/Yricky/proxycrab",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Yricky/proxycrab/releases/download/v1.3.0/proxycrab-cli-windows-x64-v1.3.0.zip",
-                "https://github.com/Yricky/proxycrab/releases/download/v1.3.0/ProxyCrab_1.3.0_x64_en-US.msi"
+                "https://github.com/Yricky/proxycrab/releases/download/v1.4.0/proxycrab-cli-windows-x64-v1.4.0.zip",
+                "https://github.com/Yricky/proxycrab/releases/download/v1.4.0/ProxyCrab_1.4.0_x64_en-US.msi"
             ],
             "hash": [
-                "sha256:75dbf1699db80c32dd526467b7a537d29bb65f71d346aa702edb64d7843bc795",
-                "sha256:cbae3c8792d27d0bb03fda51e0e7779b0dc796c5614936da1c68a98edfd999d0"
+                "565cc85e050df88591ffde252c1ee6e145635d87caca3ddb7c33db97d5b77957",
+                "642be64c6176cc3f669769b0496c20cef0d8d61f0e70a767c5f88b5cdbf1613d"
             ]
         }
     },
-    "extract_dir": ["", "PFiles"],
-    "bin": ["proxycrab-cli.exe", ["proxycrab-cli.exe", "proxycrab"]],
-    "shortcuts": [["ProxyCrab/proxy-crab-t.exe", "ProxyCrab"]],
+    "extract_dir": [
+        "",
+        "PFiles"
+    ],
+    "bin": [
+        "proxycrab-cli.exe",
+        [
+            "proxycrab-cli.exe",
+            "proxycrab"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "ProxyCrab/proxy-crab-t.exe",
+            "ProxyCrab"
+        ]
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
