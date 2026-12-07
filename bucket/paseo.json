@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.19.3",
+    "version": "0.20.1",
     "description": "Orchestrate coding agents remotely from your phone, desktop and CLI",
     "homepage": "https://github.com/getpaseo/paseo",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.19.3/Paseo-Setup-0.19.3-x64.zip",
-            "hash": "1e762396a0bd883a48436d83b8f57059230787bc8ed2501565a2748715f185f5"
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.1/Paseo-Setup-0.20.1-x64.zip",
+            "hash": "a702a839ec2ef3f8ea42dbbd5fa54e8af168b306a8a2ecadff6d7bf740ee663e"
         }
     },
     "bin": "resources/bin/paseo.cmd",
