@@ -10,5 +10,8 @@
             "hash": "sha256:835d900340946590fffc6f6132777c1cd6b89c53ddc0601b7d92c2ef850c699e"
         }
     },
-    "bin": [["run.bat", "sd-forge"]]
+    "installer": {
+        "script": "Copy-Item -Path (Join-Path $bucketsdir $bucket 'scripts\\command-wrapper\\command-wrapper.cmd') -Destination (Join-Path $dir 'command-wrapper.cmd') -Force"
+    },
+    "bin": [["command-wrapper.cmd", "sd-forge", "--workdir . run.bat"]]
 }
