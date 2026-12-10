@@ -1,5 +1,5 @@
 {
-    "version": "3.74.0",
+    "version": "3.75.0",
     "description": "Mirror GitHub repositories to self-hosted Gitea instance",
     "homepage": "https://github.com/RayLabsHQ/gitea-mirror",
     "license": "GPL-3.0-only",
@@ -12,9 +12,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RayLabsHQ/gitea-mirror/archive/refs/tags/v3.74.0.zip",
-            "hash": "f8c76062a78eacdb661de2f54eaf2ef59499d1595df0254019b169c4206d53bf",
-            "extract_dir": "gitea-mirror-3.74.0"
+            "url": "https://github.com/RayLabsHQ/gitea-mirror/archive/refs/tags/v3.75.0.zip",
+            "hash": "4dc63afb7732acfbc5d834338618e01a29d5cbec30cc4366606038da68855474",
+            "extract_dir": "gitea-mirror-3.75.0"
         }
     },
     "persist": [
