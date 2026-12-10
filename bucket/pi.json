@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
     "homepage": "https://github.com/badlogic/pi-mono",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/badlogic/pi-mono/releases/download/v1.8.0/pi-windows-x64.zip",
-            "hash": "0281e77aa0f6f0c7d7dbdc06dd1506595641fc33668bade8ab5e319d686ed879"
+            "url": "https://github.com/badlogic/pi-mono/releases/download/v1.9.0/pi-windows-x64.zip",
+            "hash": "932913987c410707e6c9f6aed63492d5ef12415ff1a07507f4d8bb913d500d2e"
         }
     },
     "bin": "pi.exe",
