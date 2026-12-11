@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.9.10",
+    "version": "1.9.11",
     "description": "PDF editor for Windows. Install or run portable. GPLv3. No account, no subscription, no telemetry",
     "homepage": "https://github.com/SteveTheKiller/KillerPDF",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.10/KillerPDF.exe",
-            "hash": "a0f054f7cc103e1a723f26417b7232d8c1ded18d68fb56d56b7a5a0dc4d72bb4"
+            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.11/KillerPDF.exe",
+            "hash": "970ca7f40afe05aaada97f75ff76ea353d0f54c4cfac224785b66630d52705d9"
         }
     },
     "shortcuts": [
