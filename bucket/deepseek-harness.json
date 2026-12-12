@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.2.2-rc.5",
+    "version": "0.3.0-rc.1",
     "description": "DeepSeek official desktop client for the Harness agent runtime, supporting background tasks, local file access and plugin management.",
     "homepage": "https://www.deepseek.com/download",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://download.deepseek.com/desktop/dsh-latest-windows-x64.exe#/dl.7z",
-            "hash": "786c9b26050c35b62c7be6a01dee2541dc1c2c5d9bd5f2dbe77beeeb8d50704e",
+            "hash": "e0e8f12f07121ea5205a31ae396bb527f26d1f6792480dcdaca32029b766ff14",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
