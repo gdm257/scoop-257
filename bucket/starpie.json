@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "StarPie 现代化 Windows 鼠标轮盘手势系统",
     "homepage": "https://github.com/Star-Pie/StarPie",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.0/StarPie-v2.0.0-Standalone-win-x64.zip",
-            "hash": "5b09a72a32ea193b4ee714aaa80b58514f18955b31f7b998c7d4d499db0a3cd4"
+            "url": "https://github.com/Star-Pie/StarPie/releases/download/v2.0.1/StarPie-v2.0.1-Standalone-win-x64.zip",
+            "hash": "73498e46517bc405e56519504de7949f2e0e7303fe20f4801cc21777e647a0fb"
         }
     },
     "shortcuts": [
