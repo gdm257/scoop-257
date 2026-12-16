@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.15.7",
+    "version": "0.15.8",
     "description": "Keyboard-driven mouse and window management for Windows and macOS — Vim-style navigation, accessibility UI hints, tiling, tabs, and workspaces",
     "homepage": "https://github.com/dccif/KeySteer",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.7/KeySteer-v0.15.7-x86_64-pc-windows-msvc.zip",
-            "hash": "a242c508d1df6881c2525ac2c419a456e647e54eed95b1683a97d9153591e014"
+            "url": "https://github.com/dccif/KeySteer/releases/download/v0.15.8/KeySteer-v0.15.8-x86_64-pc-windows-msvc.zip",
+            "hash": "88d0a9d7e78f17991032222294bc498d8e6c7568c0457374ac7486df5cd4d620"
         }
     },
     "extract_dir": "KeySteer",
