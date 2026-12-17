@@ -1,17 +1,17 @@
 {
-    "version": "1.18.1",
+    "version": "1.19.0",
     "description": "GTP engine and self-play learning in Go",
     "homepage": "https://github.com/lightvector/KataGo",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/lightvector/KataGo/releases/download/v1.18.1/katago-v1.18.1-opencl-windows-x64.zip",
-                "https://github.com/lightvector/KataGo/releases/download/v1.18.1/katago-v1.18.1-opencl-windows-x64+bs50.zip"
+                "https://github.com/lightvector/KataGo/releases/download/v1.19.0/katago-v1.19.0-opencl-windows-x64.zip",
+                "https://github.com/lightvector/KataGo/releases/download/v1.19.0/katago-v1.19.0-opencl-windows-x64+bs50.zip"
             ],
             "hash": [
-                "1710db1903ab921aa6837a9599c8474f8a59f057650217c5d9bc125ee393a9ff",
-                "12896c7dd4c418166e17748d3a053cc4b7be72e103f68ff793c3fdc6cb6f3b22"
+                "8feaa326687b3e77e0f41be187c722ba4e71c38d492f8bd40ebaf6679d6d13eb",
+                "627a7f320354d39e0fc6381625172fffc4e9f6b9e31f5c775aaa727e8216f851"
             ]
         }
     },
