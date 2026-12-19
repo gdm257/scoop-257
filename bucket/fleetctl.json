@@ -1,13 +1,13 @@
 {
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "Open-source platform for IT and security teams with thousands of computers. (Linux, macOS, Windows, Chromebooks, AWS, Google Cloud, Azure, data center, containers, IoT)",
     "homepage": "https://github.com/fleetdm/fleet",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_windows_amd64.zip",
-            "hash": "823676483fe3baaca1ca0fa60c0398cfed34c086652a136af01746736fb2593f",
-            "extract_dir": "fleetctl_v5.0.0_windows_amd64",
+            "url": "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_windows_amd64.zip",
+            "hash": "25be6d21928958cb45d55e45592bfe21573a055620a5908ee857b5b72b368142",
+            "extract_dir": "fleetctl_v5.0.1_windows_amd64",
             "bin": "fleetctl.exe"
         }
     },
