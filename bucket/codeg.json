@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.58.1",
+    "version": "0.58.2",
     "description": "Aggregate and browse AI coding agent sessions (Claude Code, Codex, Gemini CLI, etc.) in one place. Desktop app, self-hosted server, or Docker",
     "homepage": "https://github.com/xintaofei/codeg",
     "license": "Apache-2.0",
     "depends": "main/nanazip",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xintaofei/codeg/releases/download/v0.58.1/codeg_0.58.1_x64-setup.exe#/nsis.exe",
-            "hash": "3ef5e36e064bc97d7dc58284d98e02cae378afa86997416cb1a5c4b26e0e0fed"
+            "url": "https://github.com/xintaofei/codeg/releases/download/v0.58.2/codeg_0.58.2_x64-setup.exe#/nsis.exe",
+            "hash": "d54ccf55b7615912db21634a83f80555932d7334ea5ba1432901b8769c5a7586"
         }
     },
     "installer": {
