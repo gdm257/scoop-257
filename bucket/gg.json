@@ -1,12 +1,12 @@
 {
-    "version": "0.48.0",
+    "version": "0.48.1",
     "description": "GG - Gui for JJ",
     "homepage": "https://github.com/gulbanana/gg",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gulbanana/gg/releases/download/v0.48.0/gg_0.48.0_x64-setup.exe#/dl.7z",
-            "hash": "192ed9a47e7d3cfada7df019f2290bd32394abd78b48a50f51a850b793abc2a9"
+            "url": "https://github.com/gulbanana/gg/releases/download/v0.48.1/gg_0.48.1_x64-setup.exe#/dl.7z",
+            "hash": "d29bdb6d75b86d2e2942d13a6034f115c2f01605b5c2c8d7f6d8e4b39f6f01c5"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse",
