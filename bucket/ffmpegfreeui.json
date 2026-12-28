@@ -1,12 +1,12 @@
 {
-    "version": "6.6.16",
+    "version": "6.6.18",
     "description": "FFmpegFreeUI",
     "homepage": "https://github.com/Lake1059/FFmpegFreeUI/blob/main/README.md",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.16/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
-            "hash": "e595b33d71726cad521d0a9c939e3999d71314d7905ea8c4f3ea70db40f014e7"
+            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.18/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
+            "hash": "af01c41ccc922c1e09bcd889742b95a29218b2ca730f3e1511d226171f05ef1e"
         }
     },
     "shortcuts": [
