@@ -21,6 +21,10 @@
         [
             "sunshine.exe",
             "Foundation Sunshine"
+        ],
+        [
+            "assets/gui/sunshine-gui.exe",
+            "Foundation Sunshine GUI"
         ]
     ],
     "checkver": {
