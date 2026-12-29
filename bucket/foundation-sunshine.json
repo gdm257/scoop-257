@@ -4,6 +4,11 @@
     "description": "Sunshine, a self-hosted game-stream host for Moonlight, now features an HDR-friendly fork that integrates virtual displays and control panels",
     "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
     "license": "GPL-3.0-or-later",
+    "notes": [
+        "Run '$dir\\install_portable.bat' as administrator once after installing to set up the VDD driver, firewall rules and ViGEmBus.",
+        "Run '$dir\\uninstall_portable.bat' as administrator before 'scoop uninstall' to remove them.",
+        "Sunshine can be configured at https://localhost:47990/ by default."
+    ],
     "architecture": {
         "64bit": {
             "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.Portable-x64.zip",
