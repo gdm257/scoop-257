@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Local anime video player in Rust and Vulkan — no FFmpeg, in-house 2x restoration, grain-preserving upscaling & frame interpolation",
     "homepage": "https://github.com/pedronalis/rpv",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pedronalis/rpv/releases/download/v1.0.1/rpv-windows-x86_64.zip",
-            "hash": "ac5d46bb4501522c4aff18763763f6539e0b5bbfc5292c8a30b4d7433801be1d"
+            "url": "https://github.com/pedronalis/rpv/releases/download/v1.0.2/rpv-windows-x86_64.zip",
+            "hash": "95e96844cf8269c95862b2c09205187215d1f9cd06b8b9ead48004b814229d49"
         }
     },
     "extract_dir": "rpv",
