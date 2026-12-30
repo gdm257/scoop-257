@@ -1,12 +1,12 @@
 {
-    "version": "0.3.18",
+    "version": "0.3.19",
     "description": "Desktop Grist, packaged with Electron",
     "homepage": "https://github.com/gristlabs/grist-desktop",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gristlabs/grist-desktop/releases/download/v0.3.18/grist-desktop-0.3.18-win-x64.exe#/app-64.7z",
-            "hash": "61ba2d7724546dc8f5e35d82af14c45b87ebf9b07f3b8db2f33274e7d70ac487"
+            "url": "https://github.com/gristlabs/grist-desktop/releases/download/v0.3.19/grist-desktop-0.3.19-win-x64.exe#/app-64.7z",
+            "hash": "abb628f888c8ec5b2d7ac6a3af9e43233dab61815efff380d80c194497235714"
         }
     },
     "pre_install": [
