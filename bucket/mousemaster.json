@@ -1,26 +1,26 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "96",
+    "version": "97",
     "description": "Mouseless mouse control and advanced keyboard customization",
     "homepage": "https://github.com/petoncle/mousemaster",
     "license": "Unknown",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/petoncle/mousemaster/releases/download/96/mousemaster.exe",
-                "https://github.com/petoncle/mousemaster/releases/download/96/author.properties",
-                "https://github.com/petoncle/mousemaster/releases/download/96/mouseable.properties",
-                "https://github.com/petoncle/mousemaster/releases/download/96/neo-mousekeys-ijkl.properties",
-                "https://github.com/petoncle/mousemaster/releases/download/96/neo-mousekeys-wasd.properties",
-                "https://github.com/petoncle/mousemaster/releases/download/96/warpd.properties"
+                "https://github.com/petoncle/mousemaster/releases/download/97/mousemaster.exe",
+                "https://github.com/petoncle/mousemaster/releases/download/97/author.properties",
+                "https://github.com/petoncle/mousemaster/releases/download/97/mouseable.properties",
+                "https://github.com/petoncle/mousemaster/releases/download/97/neo-mousekeys-ijkl.properties",
+                "https://github.com/petoncle/mousemaster/releases/download/97/neo-mousekeys-wasd.properties",
+                "https://github.com/petoncle/mousemaster/releases/download/97/warpd.properties"
             ],
             "hash": [
-                "4a1425f0185bab0329d0d7a1ef26d940e8548a69857a4175c19879d5ba796bc3",
-                "1be531b1073d58f4590b8d5e3262083fb0cb28f56e15efd2f4afee1c27031252",
-                "165dd94e078d5beaba30ae4b8c5eb9abb274e03a901923e4e3c16e0b11ac7588",
-                "98a0139f00459dbf823f734ebab677dac61d0eb0f452220da729fc9405921541",
-                "d5c38e342b1ac6762d395e7965b52c1712742d5d236ba72a5642c762eab33e7e",
-                "59e1ac76689458db76fae31e3977af0238b763642eed74594807590ff854e393"
+                "5958b9cda1a3e9a00aaddb408c6bd3c239a67267b02f2b73018bdbc790b72d74",
+                "409dab4ae5450aecee2c6fb9addebc8a264b96e1c8ce3c7dff36792076cb1025",
+                "1a0dcf413e2f9499fd5485046349c62b494b1376fc415d913b3c89c7365f06f6",
+                "7c1efdbc834b7429070b01f669b01b605096ab0aba29b8da8ec79fc9a7e83f3b",
+                "ce98669c7838263bb8958fbaf5e5968a28369f982767f3f79e1832d7aa307eed",
+                "aac78e02a686d90693ceff49e0a44afe52e73cf98ba0bc7a0e4b139bbe016235"
             ]
         }
     },
